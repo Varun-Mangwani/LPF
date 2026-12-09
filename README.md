@@ -1,27 +1,6 @@
 # Ledger Personal Finance (LPF)
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}A personal finance dashboard designed to make money
-management easier to understand.`</strong>`{=html} `<br />`{=html} Track
-financial activity, review your position, and get a clearer picture of
-your finances in one place.
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<a href="https://lpf-five.vercel.app/dashboard">`{=html}Live
-Demo`</a>`{=html} ·
-`<a href="https://github.com/Varun-Mangwani/LPF">`{=html}Source
-Code`</a>`{=html}
-```{=html}
-</p>
-```
-
-------------------------------------------------------------------------
+<h3>Take Control of Your Money. Build Better Financial Habits.</h3>
 
 ## Overview
 
