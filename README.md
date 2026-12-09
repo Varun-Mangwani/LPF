@@ -1,5 +1,7 @@
 # Ledger Personal Finance (LPF)
 
+<img src="https://i.ibb.co/pBSwzkL2/LPF-Finance-Plan-Track-Grow.png" alt="LPF Finance Plan Track Grow" border="0">
+
 <h3>Take Control of Your Money. Build Better Financial Habits.</h3>
 
 ## Overview
